@@ -1,0 +1,25 @@
+GeckoFE - Gecko Forensic Environment
+Copyright 2026 digi-gecko
+
+GeckoFE's own source code (Disk Tool, Disk Imager, the desktop shell,
+GeckoFE Builder, WinPEExplorer, geckoimager, geckodisk, DisplaySetup, the build and startup
+scripts) is licensed under the Apache License, Version 2.0; see LICENSE.
+
+The GeckoFE image and this repository also contain third-party software that is NOT
+covered by that licence and remains under its owners' terms: FTK Imager (Exterro), the
+Microsoft Windows PE components, ExplorerFrame and the TPM PowerShell module, the .NET
+runtime (Microsoft, MIT licence), the vendor driver packages, the Microsoft fonts
+and Open Sans (The Open Sans Project Authors, SIL Open Font License 1.1; components/fonts/OFL.txt). See
+DEPENDENCIES.md for the list and keep their original notices.
+
+BitQuery (components/bitquery/BitQuery.bat) is based on bitqueryV2.bat by David Mann
+(Control-F), and keeps that credit.
+
+GeckoFE is provided "as is", without warranty of any kind (Apache License 2.0, sections 7
+and 8). It does not by itself qualify an image or a process for forensic use: validate it
+on the hardware and under the procedures you rely on.
+
+GeckoFE (Gecko Forensic Environment) is built on Microsoft Windows Preinstallation
+Environment (WinPE), part of the Windows Assessment and Deployment Kit (ADK). Microsoft,
+Windows, Windows PE and BitLocker are trademarks of the Microsoft group of companies.
+GeckoFE is not made, endorsed or supported by Microsoft.

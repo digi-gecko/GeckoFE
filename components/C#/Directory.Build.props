@@ -1,0 +1,21 @@
+<Project>
+  <!-- Shared settings for every GeckoFE C# project in this folder. The SDK is pinned by
+       components\global.json, which WinPEExplorer shares: all .NET programs in the image
+       are published into one folder and run on one copy of the .NET runtime. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <!-- Published for win-x64 or win-arm64 by the build script (-Architecture). -->
+    <RuntimeIdentifiers>win-x64;win-arm64</RuntimeIdentifiers>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <LangVersion>14.0</LangVersion>
+    <RootNamespace>GeckoFE</RootNamespace>
+    <Product>GeckoFE</Product>
+    <Company>GeckoFE</Company>
+    <Copyright>Copyright 2026 digi-gecko. Licensed under the Apache License 2.0.</Copyright>
+    <Version>1.0</Version>
+    <Deterministic>true</Deterministic>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+</Project>

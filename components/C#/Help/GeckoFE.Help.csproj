@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>GeckoFE.Help</AssemblyName>
+    <AssemblyTitle>GeckoFE Help</AssemblyTitle>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>..\..\icons\Help.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\icons\Help.ico" LogicalName="app.ico" />
+    <!-- The Help text: edit HelpText.md, which explains its own markup. -->
+    <EmbeddedResource Include="HelpText.md" LogicalName="HelpText.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Common\GeckoFE.Common.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="GeckoFE.Tests" />
+    <InternalsVisibleTo Include="GeckoFE.Preview" />
+  </ItemGroup>
+</Project>

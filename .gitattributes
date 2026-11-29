@@ -1,0 +1,34 @@
+# Default: store and check out every file byte-for-byte. Vendor payloads, signed
+# driver INF/CAT pairs and Microsoft modules must never be line-ending converted,
+# because catalog signatures and clean-inputs.json hash their exact bytes.
+* -text
+
+# Project-owned sources: CRLF in the working tree (cmd.exe batch parsing needs CRLF,
+# and the pinned input manifest records the CRLF bytes).
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.vbs text eol=crlf
+*.ini text eol=crlf
+*.cs text eol=crlf
+*.csproj text eol=crlf
+*.props text eol=crlf
+*.manifest text eol=crlf
+*.config text eol=crlf
+*.json text eol=crlf
+*.md text eol=crlf
+*.xml text eol=crlf
+*.txt text eol=crlf
+.gitignore text eol=crlf
+.gitattributes text eol=crlf
+
+# Go sources use gofmt's LF convention.
+*.go text eol=lf
+go.mod text eol=lf
+go.sum text eol=lf
+
+# Third-party payloads keep their exact vendor bytes even where an extension above matches.
+components/drivers/** -text
+components/FTK?Imager/** -text
+components/powershell/** -text
+components/shell/System32/** -text

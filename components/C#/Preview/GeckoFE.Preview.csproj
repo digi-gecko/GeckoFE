@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Renders the GeckoFE and WinPEExplorer dialogs to PNG at this computer's DPI, to check their
+       layout and scaling (run with Windows set to 200%). Not deployed. -->
+  <PropertyGroup>
+    <AssemblyName>GeckoFE.Preview</AssemblyName>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Common\GeckoFE.Common.csproj" />
+    <ProjectReference Include="..\DiskTool\DiskTool.csproj" />
+    <ProjectReference Include="..\DiskImager\DiskImager.csproj" />
+    <ProjectReference Include="..\Desktop\GeckoFE.Desktop.csproj" />
+    <ProjectReference Include="..\Builder\GeckoFE.Builder.csproj" />
+    <ProjectReference Include="..\Help\GeckoFE.Help.csproj" />
+  </ItemGroup>
+</Project>

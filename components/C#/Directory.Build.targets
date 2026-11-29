@@ -1,0 +1,7 @@
+<Project>
+  <!-- Every GeckoFE executable shares Common\app.manifest unless it names its own (GeckoFE Builder
+       needs administrator rights); DPI awareness is set by UiStartup.Run. -->
+  <PropertyGroup Condition="'$(OutputType)' != 'Library' And '$(ApplicationManifest)' == ''">
+    <ApplicationManifest>$(MSBuildThisFileDirectory)Common\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+</Project>

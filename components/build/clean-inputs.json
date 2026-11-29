@@ -1,0 +1,1096 @@
+﻿{
+    "Schema":  1,
+    "WindowsVersion":  "10.0.26100.1",
+    "AdkRelease":  "10.1.26100.9457",
+    "Origin":  "Local GeckoFE inputs preserved from the customised image and supplied application/driver packages; hashes identify bytes, not redistribution permission.",
+    "Files":  [
+                  {
+                      "Path":  "startup\\GeckoFE-Unattend.xml",
+                      "SHA256":  "F97669E51CC705AA47060E426C358C30AA5C3E9BCBFD6936628F9A4C640C8220"
+                  },
+                  {
+                      "Path":  "startup\\README.md",
+                      "SHA256":  "332AD499E67EB4928D359F055333559D240546717B658EF2693C6D6897806740"
+                  },
+                  {
+                      "Path":  "startup\\startnet.cmd",
+                      "SHA256":  "B508E6C17040B4D41C13C4EDEBE8E7B3DE5A3ECD8D24CBA1D1DCCB3FDAE9BCE3"
+                  },
+                  {
+                      "Path":  "startup\\Startup.cmd",
+                      "SHA256":  "FD66178147866F241E6D3545CF35F80B9E0A81A0FC757D837617271E7842539C"
+                  },
+                  {
+                      "Path":  "startup\\Startup.vbs",
+                      "SHA256":  "3311D1FA401F1129A13E623007609E2833C44AB2AFA1B2CB5749A9018FBC9854"
+                  },
+                  {
+                      "Path":  "startup\\winpeshl.ini",
+                      "SHA256":  "664CFE07EA595A0D9B297ADEE173D7D03F82D5EC445CE442472F90BB7F4C0706"
+                  },
+                  {
+                      "Path":  "shell\\System32\\en-US\\ExplorerFrame.dll.mui",
+                      "SHA256":  "7C10F483BCE1F4740DDD6B340A00458952CA9F5E006376719B43ECFDEA0F3732"
+                  },
+                  {
+                      "Path":  "shell\\System32\\ExplorerFrame.dll",
+                      "SHA256":  "B7BDA6011C0C13A81A6EA9670789C3ECB241CAF994D31E274ADD18704929CA6D"
+                  },
+                  {
+                      "Path":  "powershell\\TrustedPlatformModule\\Microsoft.Tpm.Commands.dll",
+                      "SHA256":  "286F5D85F154E3FB21D670F8A35FC5ADE2087F1E34F3700C1967ECCAC83D9403"
+                  },
+                  {
+                      "Path":  "powershell\\TrustedPlatformModule\\TrustedPlatformModule.psd1",
+                      "SHA256":  "6FE0CC460BF8406DE5FE1062C9185891D4B8E9F58A15F67B6360A4D02BFF1602"
+                  },
+                  {
+                      "Path":  "FTK Imager\\ad_globals.dll",
+                      "SHA256":  "BEA23970B4FB9459A63D16B8721721CAFEFE51130CFAECB6BCA997CF21C96FB7"
+                  },
+                  {
+                      "Path":  "FTK Imager\\ad_log.dll",
+                      "SHA256":  "E7299A4246B8F3EAFB7792509BFBE617A3099E89DD3D159473B10236CB4DBE05"
+                  },
+                  {
+                      "Path":  "FTK Imager\\adefs.dll",
+                      "SHA256":  "8619D157B2C3B2A82BFB0EDC0349AB54768F179B3531A6B17EE88930FB231602"
+                  },
+                  {
+                      "Path":  "FTK Imager\\adencrypt.dll",
+                      "SHA256":  "2B3DEEAB579D32B827E419995D6F3CDE2F8688F0D2C70B06F32EF11F89225D10"
+                  },
+                  {
+                      "Path":  "FTK Imager\\adencrypt_gui.exe",
+                      "SHA256":  "EE085AEBE00E8F287E1E6E952A06533683C244E822C50957DB2AE55D6E761613"
+                  },
+                  {
+                      "Path":  "FTK Imager\\adese.dll",
+                      "SHA256":  "AD7D71299C8C22F7B49627EDEC0663BC294FB4BA6994F02CA83DCD7DB3AE2E92"
+                  },
+                  {
+                      "Path":  "FTK Imager\\adfbfs_globals.dll",
+                      "SHA256":  "92AEE08578F4761DC4A66AA379C33E98F0E085A51ADEAE8AA47E2BC356A3DF08"
+                  },
+                  {
+                      "Path":  "FTK Imager\\adfs_globals.dll",
+                      "SHA256":  "4203F20ECCBDEB9B16F7047F2354558D7B56F8B25AA9BE269AD92F14CB5575F9"
+                  },
+                  {
+                      "Path":  "FTK Imager\\ADG_EULA.rtf",
+                      "SHA256":  "28571B3C92E072785416A5177AC29A3F34144D9ADF8B4A8B1C5FAC1B51C91699"
+                  },
+                  {
+                      "Path":  "FTK Imager\\ADIso.exe",
+                      "SHA256":  "15225736D469872A391873D57F8217657BF45B6655594A32CD62BB707BB8A1B2"
+                  },
+                  {
+                      "Path":  "FTK Imager\\ADIsoDLL.dll",
+                      "SHA256":  "86C2DB026764B5CF9FACE6068285F446D6DBB0A1B0F6824F5DAEDF2871AF38C7"
+                  },
+                  {
+                      "Path":  "FTK Imager\\adlib.dll",
+                      "SHA256":  "36F5B2222B68A14B7B7AEE2C4A9128B112589CA5B4A2811E72D5FEB9551DD3B8"
+                  },
+                  {
+                      "Path":  "FTK Imager\\adlotus.dll",
+                      "SHA256":  "729F9C69A37047FFA6858D0F40502C8DA02ADE9BD34C07E865C1D03AEBB2D646"
+                  },
+                  {
+                      "Path":  "FTK Imager\\adshared.dll",
+                      "SHA256":  "A278367A0D8E2E536901CE9D1A88E90419512DE206147A09B773BB6BDA2DAC71"
+                  },
+                  {
+                      "Path":  "FTK Imager\\adsharedfbfs.dll",
+                      "SHA256":  "8137A6EEECD8F5D7D98A8FDDB5069EDBB1BDC3184A53FF38FA974C32E24B3B0F"
+                  },
+                  {
+                      "Path":  "FTK Imager\\adsharedfs.dll",
+                      "SHA256":  "482E4DE3E2710F5CA86A54014F22B1321749FB81EE1861BE7A56B9FD0C66685F"
+                  },
+                  {
+                      "Path":  "FTK Imager\\adshattrdefs.dll",
+                      "SHA256":  "A766C36705D95AEDE604227F0B706E4D845C1408B0471B46E739DD82956AE905"
+                  },
+                  {
+                      "Path":  "FTK Imager\\adtz_globals.dll",
+                      "SHA256":  "8FA2C61301C007227FDE47B1DA6A8FFCF948050B3551004A1AB95DE4CE919857"
+                  },
+                  {
+                      "Path":  "FTK Imager\\boost_chrono-vc140-mt-1_59.dll",
+                      "SHA256":  "C7851B6B68F4325A630A7B0BF8C3A339300142954CC8B1B5CBFAD690A3C3ECD5"
+                  },
+                  {
+                      "Path":  "FTK Imager\\boost_date_time-vc140-mt-1_59.dll",
+                      "SHA256":  "79050C49B3BB27471A2834C712774A516C3F668A26918F705F159ADD5BCF3E8B"
+                  },
+                  {
+                      "Path":  "FTK Imager\\boost_filesystem-vc140-mt-1_59.dll",
+                      "SHA256":  "CC7507478A73E10A1D6DBCA27E6E0F1452B7CEC3784C38FCFC6FA19AF6C05A3C"
+                  },
+                  {
+                      "Path":  "FTK Imager\\boost_regex-vc140-mt-1_59.dll",
+                      "SHA256":  "0286629B09C86352D2EE0FEDD3DFE2CBA6CAD2DD0EA10119CE9C40FBC1692855"
+                  },
+                  {
+                      "Path":  "FTK Imager\\boost_system-vc140-mt-1_59.dll",
+                      "SHA256":  "34AA1612155DA3DB7332E29122F72A3CB9BB0C6E89257936443379C4EE2F5A29"
+                  },
+                  {
+                      "Path":  "FTK Imager\\boost_thread-vc140-mt-1_59.dll",
+                      "SHA256":  "60566D29631DBF229792475490BF65EF3F247A0261793EDE7BA11D1F1B01C1E8"
+                  },
+                  {
+                      "Path":  "FTK Imager\\cbfsconnect22.dll",
+                      "SHA256":  "9B8DEAD5DC88045955BE9E8E495CFFF5279688CD4BA734FC6F7B1B7676B09E98"
+                  },
+                  {
+                      "Path":  "FTK Imager\\cbfsdisk22.dll",
+                      "SHA256":  "5CF5E1368AF6A5DE5AD3645485FD8DC99B0B1B33970907DC773480C8426F36B3"
+                  },
+                  {
+                      "Path":  "FTK Imager\\efsdecrypter.dll",
+                      "SHA256":  "A6C539A86CE223C83CD6264A3A4BDBA4D048CEEA504A91766E4A1D4E92CE2846"
+                  },
+                  {
+                      "Path":  "FTK Imager\\FTK Imager.exe",
+                      "SHA256":  "1C233DCC7737F99091D6ADDDC2A332F5018B8C14ACE0D788F07934230A9C1222"
+                  },
+                  {
+                      "Path":  "FTK Imager\\help\\enu\\FTKImager_UserGuide.pdf",
+                      "SHA256":  "EE0F609880FD3F2E6B41A8F32474CAAB8FE2408D83D618D791AAFDA5C8CA5AFA"
+                  },
+                  {
+                      "Path":  "FTK Imager\\icudt57.dll",
+                      "SHA256":  "184A0C472C51284203C371BD072895A4E5EB4611D42B65EA94C2DF4B99C7E1AA"
+                  },
+                  {
+                      "Path":  "FTK Imager\\icuin57.dll",
+                      "SHA256":  "FB5F42A951F79CADE34CE48A0D73859A22CBC80A61A74DC12E7C0A5893885775"
+                  },
+                  {
+                      "Path":  "FTK Imager\\icuuc57.dll",
+                      "SHA256":  "493696BE58692272305151596FCB07EA6218E963BF156B0FBB32DB104B8C2BE9"
+                  },
+                  {
+                      "Path":  "FTK Imager\\IsoBuster.dll",
+                      "SHA256":  "8B9803A86C79F89DC1E831081407FA45B3CE480B3169FD19F90AA0E638323EB0"
+                  },
+                  {
+                      "Path":  "FTK Imager\\LGPL\\libbfio\\readme_lgpl.txt",
+                      "SHA256":  "069A0B535003EE48C21A9AC143642B77FBF93EE75C376EE6CAC02D833537CEEB"
+                  },
+                  {
+                      "Path":  "FTK Imager\\LGPL\\libvshadow\\readme_lgpl.txt",
+                      "SHA256":  "50C2228702C7AC74A99CAA45B44306CD9DFC87A819A2D2BDE1BD1BC96833E790"
+                  },
+                  {
+                      "Path":  "FTK Imager\\libbfio.dll",
+                      "SHA256":  "6EA09E6D4BBBCE7AA6697C15DFEC65988B95D7D8EBCE515CAE2DE5951C768BBA"
+                  },
+                  {
+                      "Path":  "FTK Imager\\libeay32.dll",
+                      "SHA256":  "46B78A9A5FD2EAD7A99E7E04086F958F69B94DEBA38E910E0891E6ACA449E332"
+                  },
+                  {
+                      "Path":  "FTK Imager\\libvshadow.dll",
+                      "SHA256":  "0514E68455D578ABC502118F8B8AB5357F4580E4D7DC478D99735227D20EA6BA"
+                  },
+                  {
+                      "Path":  "FTK Imager\\LMS.dll",
+                      "SHA256":  "E2DAAA1AA67CF19C10885C903AF65D81ACD6D6BC77BB7E2CB1481692A5114124"
+                  },
+                  {
+                      "Path":  "FTK Imager\\LMS-FS.dll",
+                      "SHA256":  "3BA3FEFF013852B468AE16F1E91F09E0032D49A094E48ECECBCDF633B682D117"
+                  },
+                  {
+                      "Path":  "FTK Imager\\ProfUISad64.dll",
+                      "SHA256":  "D087C418B519812DA0BD755A31F2C60DE4EBD1AAD7B5ECFF92157E6E2F7B6E6B"
+                  },
+                  {
+                      "Path":  "FTK Imager support\\avifil32.dll",
+                      "SHA256":  "4944D79009A8FBE4E737655FEE92AE61E3564B1EE3CA40037D76BE6A335BCEDF"
+                  },
+                  {
+                      "Path":  "FTK Imager support\\mfc140u.dll",
+                      "SHA256":  "22C08B09F1DB53506D47B56814BCDD2630D2651253CD7AB897A97B01BA7B38E4"
+                  },
+                  {
+                      "Path":  "FTK Imager support\\msacm32.dll",
+                      "SHA256":  "F77312070A57B67E6E9EE0F4B66BBF38D08F01A40E5721F04064485298AD1263"
+                  },
+                  {
+                      "Path":  "FTK Imager support\\msvcp100.dll",
+                      "SHA256":  "934D882EFD3C0F3F1EFBC238EF87708F3879F5BB456D30AF62F3368D58B6AA4C"
+                  },
+                  {
+                      "Path":  "FTK Imager support\\msvcp140.dll",
+                      "SHA256":  "959C2BE421BB7F1C71690CFB4FBC98AB63B63A58A50B458383F89B6BA5C1143A"
+                  },
+                  {
+                      "Path":  "FTK Imager support\\msvcp80.dll",
+                      "SHA256":  "40F6502679CEE0B657B0005278FBE7213BDDA6DEAACF868058E17737C182E1B4"
+                  },
+                  {
+                      "Path":  "FTK Imager support\\msvcp90.dll",
+                      "SHA256":  "7EE97643CFEDA8A79B7CAFA5EF3A010B2F85EF868356D30D7EE09AF8E85FF38A"
+                  },
+                  {
+                      "Path":  "FTK Imager support\\msvcr100.dll",
+                      "SHA256":  "AE3CB6C6AFBA9A4AA5C85F66023C35338CA579B30326DD02918F9D55259503D5"
+                  },
+                  {
+                      "Path":  "FTK Imager support\\msvcr80.dll",
+                      "SHA256":  "690F12C490BEE2BF17AB7B6804E6E9B96F51C304350CCDE80FE5C7EEFA89720E"
+                  },
+                  {
+                      "Path":  "FTK Imager support\\msvcr90.dll",
+                      "SHA256":  "4546EB9106E86E471CAF0870ACDD4D1FE34C2AD293F596FD55B82215B922AE14"
+                  },
+                  {
+                      "Path":  "FTK Imager support\\msvfw32.dll",
+                      "SHA256":  "5D111BF8883BAB610496C731B0B1602287F662ECE5AA695EB7A6C5608C2DDAC9"
+                  },
+                  {
+                      "Path":  "FTK Imager support\\rpcrt4.dll",
+                      "SHA256":  "7C079DEFDF8C41B5EB4D7883603944BF45D6D04F981BF39EDF1D624AC51B90AD"
+                  },
+                  {
+                      "Path":  "FTK Imager support\\vcruntime140.dll",
+                      "SHA256":  "2AA86A67CE51FBA3FBF3D90635332FFF61D505E8B9150AD56C98232B3672AE86"
+                  },
+                  {
+                      "Path":  "FTK Imager support\\vcruntime140_1.dll",
+                      "SHA256":  "A1E752B2E2E2D69F29892371A47AD50A56FDDF978D8EE09959CEBE9780441603"
+                  },
+                  {
+                      "Path":  "drivers\\amddrtm.inf_amd64_8b8eca36d7c65da7\\amddrtm.cat",
+                      "SHA256":  "255E0ED44F63EC68B841D5876EE1AFF7716F884320C32087D3ED25BC71A94FFD"
+                  },
+                  {
+                      "Path":  "drivers\\amddrtm.inf_amd64_8b8eca36d7c65da7\\amddrtm.dll",
+                      "SHA256":  "90EA3BEF5872C6958C71510663EA1CD1DC720B16E70ABB64E8535AADAD621AFA"
+                  },
+                  {
+                      "Path":  "drivers\\amddrtm.inf_amd64_8b8eca36d7c65da7\\amddrtm.inf",
+                      "SHA256":  "CD6B4AE2AD689A0B072CABF4EAE685D6CFD1849E1A3BB9F68C439E599E94AC5D"
+                  },
+                  {
+                      "Path":  "drivers\\amdgpio2.inf_amd64_a3ca1407d6201def\\amdgpio2.cat",
+                      "SHA256":  "A0B8F56F0DA7F11F066113B4E811806787892D1072875DEEEAC43BFAE0CF2658"
+                  },
+                  {
+                      "Path":  "drivers\\amdgpio2.inf_amd64_a3ca1407d6201def\\amdgpio2.inf",
+                      "SHA256":  "1ABF1365C3A20D33672DC7C46B605035CAEE27111B51A37690A02295D7DCDC66"
+                  },
+                  {
+                      "Path":  "drivers\\amdgpio2.inf_amd64_a3ca1407d6201def\\amdgpio2.sys",
+                      "SHA256":  "93DC48E60476F5D4DC456657387EF46E38D5E705F51B55543F044AA2F1E9E0F6"
+                  },
+                  {
+                      "Path":  "drivers\\amdi2c.inf_amd64_f48bbade82785341\\amdi2c.cat",
+                      "SHA256":  "FB83E068FAD0ECA1609AD8A5FC647549478D2C44021668584DCCB36C4CFE35DD"
+                  },
+                  {
+                      "Path":  "drivers\\amdi2c.inf_amd64_f48bbade82785341\\amdi2c.inf",
+                      "SHA256":  "78C44E18BD24F3264180B31E1A3AD0C740455AD098AAE87A3B06EA07ACCEF132"
+                  },
+                  {
+                      "Path":  "drivers\\amdi2c.inf_amd64_f48bbade82785341\\amdi2c.sys",
+                      "SHA256":  "6EA32494A758ED615C1123D590E2BF95BBAC0C075FD913B7F8A9910441BC3B9D"
+                  },
+                  {
+                      "Path":  "drivers\\amdinterface.inf_amd64_6b545637c043e49d\\AMDInterface.cat",
+                      "SHA256":  "EF5FABCA1DBE96E4EB0351A41F15F7FED79EB6E2D52E4D76D167DF022830442F"
+                  },
+                  {
+                      "Path":  "drivers\\amdinterface.inf_amd64_6b545637c043e49d\\AMDInterface.inf",
+                      "SHA256":  "0D997932E2386CE5279590F3142EDD863FF90D74DE43D58B036F79142A7A0A49"
+                  },
+                  {
+                      "Path":  "drivers\\amdmicropep.inf_amd64_67fe397916221d0f\\AmdMicroPEP.cat",
+                      "SHA256":  "1785334E70A8D7A2CACA74E9F1B5DC7E66C6710C8345C6BE90284CD6059785BE"
+                  },
+                  {
+                      "Path":  "drivers\\amdmicropep.inf_amd64_67fe397916221d0f\\AmdMicroPEP.inf",
+                      "SHA256":  "3D328D1962866F691994513183FBBEB7B14D334C78B46A5EA4E8EA298D65ECF3"
+                  },
+                  {
+                      "Path":  "drivers\\amdmicropep.inf_amd64_67fe397916221d0f\\AmdMicroPEP.sys",
+                      "SHA256":  "ACA1108507AB65EC699F7218091BE06F2AD04E96D009421C4BFB2493BD4D28E8"
+                  },
+                  {
+                      "Path":  "drivers\\amdpmf.inf_amd64_59883f64a7e79969\\amdpmf.cat",
+                      "SHA256":  "4719B3A2036A6EE751AF5793FDC7320787D972F61CCBAA6A21FFFD2B4001ED37"
+                  },
+                  {
+                      "Path":  "drivers\\amdpmf.inf_amd64_59883f64a7e79969\\amdpmf.inf",
+                      "SHA256":  "F084208BE7D09A38228F3EBB040ADCBB4422B595B2928AA0EF35FB526860E34F"
+                  },
+                  {
+                      "Path":  "drivers\\amdpmf.inf_amd64_59883f64a7e79969\\amdpmf.sys",
+                      "SHA256":  "2B71227D3BCB903A75FAEDC84DB9E51B078F31282476DA0074D2F338EFC495BC"
+                  },
+                  {
+                      "Path":  "drivers\\amdpmf.inf_amd64_59883f64a7e79969\\amdpmfservice.exe",
+                      "SHA256":  "1043410E6529E23F1ACDFFC63DFAEAE2D900A8B3308CCE215FCA776DBB21E953"
+                  },
+                  {
+                      "Path":  "drivers\\amdpmf.inf_amd64_59883f64a7e79969\\AmdPMFServices.dll",
+                      "SHA256":  "7D74D5D1B3CA26979B341AC52A7DF186E3D0FED08ACEBB834B40283F9C83EEE7"
+                  },
+                  {
+                      "Path":  "drivers\\amdpmf.inf_amd64_59883f64a7e79969\\amdpmfserviceuser.exe",
+                      "SHA256":  "8145282CE819889B9D8988509B48AF441941A5F53B4189674AB39E09491C8573"
+                  },
+                  {
+                      "Path":  "drivers\\amdppmpf.inf_amd64_55e290622328198c\\AMD.Power.NVMe.ppkg",
+                      "SHA256":  "6DA3318B9F933E46DF2304537C1A42C04A32DE65C473E9386240BFA0B57C892A"
+                  },
+                  {
+                      "Path":  "drivers\\amdppmpf.inf_amd64_55e290622328198c\\AMD.Power.Processor.ppkg",
+                      "SHA256":  "6A170D8E35DD6E0949AC3A355F298176C02564A8B01330841B08CD4E5CAA6482"
+                  },
+                  {
+                      "Path":  "drivers\\amdppmpf.inf_amd64_55e290622328198c\\amdppmpf.cat",
+                      "SHA256":  "E0FE22DEFCFE0BBBEB8225E8C71C2D4A91A136C13856D8903F7BB11EE5447FBC"
+                  },
+                  {
+                      "Path":  "drivers\\amdppmpf.inf_amd64_55e290622328198c\\AMDPPMPF.inf",
+                      "SHA256":  "9F22D0E94F7E256FB9B018A577CD5F23E5D267A0D8C8E71F324688B24B49131A"
+                  },
+                  {
+                      "Path":  "drivers\\amdpsp.inf_amd64_6e524c6de222bb5b\\amdpsp.cat",
+                      "SHA256":  "1A501FA914244CE4253F0D12F5485F23004FB1568556EDA9E34421235B6D12F7"
+                  },
+                  {
+                      "Path":  "drivers\\amdpsp.inf_amd64_6e524c6de222bb5b\\amdpsp.inf",
+                      "SHA256":  "8B122D63E3ACA67B4EDCFFBDBFC99BEE248AF3E58F5D5AA99992DF1293161FD1"
+                  },
+                  {
+                      "Path":  "drivers\\amdpsp.inf_amd64_6e524c6de222bb5b\\amdpsp.sys",
+                      "SHA256":  "07EBCE2600442000C910D68A22020D421015D279A7DC45DD561CF6BC79F58271"
+                  },
+                  {
+                      "Path":  "drivers\\amdpsp.inf_amd64_6e524c6de222bb5b\\amdtee_api32.dll",
+                      "SHA256":  "25CE1178A286973F52576FE151D53437A49A0AD00DAD4B0747B864893AE1F156"
+                  },
+                  {
+                      "Path":  "drivers\\amdpsp.inf_amd64_6e524c6de222bb5b\\amdtee_api64.dll",
+                      "SHA256":  "2EF691D1C4B6FB5C4AC7A7404C5C94AF189266AD64C0720BF625F9D21104157D"
+                  },
+                  {
+                      "Path":  "drivers\\etd.inf_amd64_7a5debe5be58535d\\ETD.cat",
+                      "SHA256":  "D7B4AAB82DECCF7E2BCC8A75028701BCFB5E3532860532E3C26758D1C40BC37F"
+                  },
+                  {
+                      "Path":  "drivers\\etd.inf_amd64_7a5debe5be58535d\\ETD.inf",
+                      "SHA256":  "15FE5DFB5CC49D10D1140DE82213530BFB4A9361C3230C04747361F1EEC474C0"
+                  },
+                  {
+                      "Path":  "drivers\\etd.inf_amd64_7a5debe5be58535d\\ETD.sys",
+                      "SHA256":  "FE79D0228C18E1E373453E0B754368389C13BDBF941B9D5B003C6FD86A9CA618"
+                  },
+                  {
+                      "Path":  "drivers\\etd.inf_amd64_7a5debe5be58535d\\ETDApix.dll",
+                      "SHA256":  "FB87EF8ECA3AD799141C734F11EDDE718637D730572C6592BBF7E81300F37378"
+                  },
+                  {
+                      "Path":  "drivers\\etd.inf_amd64_7a5debe5be58535d\\ETDCmds.dll",
+                      "SHA256":  "8AFFE466F37DB25BD634AB495AB77938D9ADC5369EECF51C874BF5EC473417ED"
+                  },
+                  {
+                      "Path":  "drivers\\etd.inf_amd64_7a5debe5be58535d\\ETDCtrl.exe",
+                      "SHA256":  "5AC0504CF0AFF0A274941A7903587CBC8FAA8EF537262F5DE63764300C4C985F"
+                  },
+                  {
+                      "Path":  "drivers\\etd.inf_amd64_7a5debe5be58535d\\ETDCtrlHelper.exe",
+                      "SHA256":  "CB97F84A9F69DF9D48CCC30EB8F0CD503B8B6E61FD14A4C6CAA0D5629D981217"
+                  },
+                  {
+                      "Path":  "drivers\\etd.inf_amd64_7a5debe5be58535d\\ETDFavorite.dll",
+                      "SHA256":  "FF3639384ADF2E9A7768A772421D20723DDF37D17FD01F62FF5B04496FC9D023"
+                  },
+                  {
+                      "Path":  "drivers\\etd.inf_amd64_7a5debe5be58535d\\ETDService.exe",
+                      "SHA256":  "1D28C0385AE6DE40A829D0EEEEA0CC4A99F1A07E4B8E7A02283C77896689E869"
+                  },
+                  {
+                      "Path":  "drivers\\etd.inf_amd64_7a5debe5be58535d\\ETDVersion.dll",
+                      "SHA256":  "41DF74BF56AC7D9F452A9F3A42D503B6849B63355751620CE113AD83B9A02FB2"
+                  },
+                  {
+                      "Path":  "drivers\\etdi2c.inf_amd64_2eb4a95c8d76928d\\ETDI2C.cat",
+                      "SHA256":  "0D6FF78789C604B0FA3EE4CD20D06ED9FEBFEA97E714CEEBBE666D30E88C6D06"
+                  },
+                  {
+                      "Path":  "drivers\\etdi2c.inf_amd64_2eb4a95c8d76928d\\ETDI2C.inf",
+                      "SHA256":  "F22CF868522D994733602CC9DAE2B730BFF1B40CF17CD8B5173BA00CD39D04DE"
+                  },
+                  {
+                      "Path":  "drivers\\etdi2c.inf_amd64_2eb4a95c8d76928d\\ETDI2C.sys",
+                      "SHA256":  "67C21B5925A97A0CD475F1A89F300D8896CBACDCA35D2789CAB6C94B0EB4E6E3"
+                  },
+                  {
+                      "Path":  "drivers\\hideventfilter.inf_amd64_fe647780965d118d\\HidEventFilter.cat",
+                      "SHA256":  "8FA716E2C54786E817B799AAF717F57F95565CD806EA1709D302D011F5642EB4"
+                  },
+                  {
+                      "Path":  "drivers\\hideventfilter.inf_amd64_fe647780965d118d\\HidEventFilter.inf",
+                      "SHA256":  "25A9362EE618C9574A6CE6FAEB4385FD05479DA49DC68BF7C51CE94D15343F83"
+                  },
+                  {
+                      "Path":  "drivers\\hideventfilter.inf_amd64_fe647780965d118d\\HidEventFilter.sys",
+                      "SHA256":  "75C61D9492C26F5635EF5964A2C480C1C5F8DBCEF13BECE20426EE39DCBC2406"
+                  },
+                  {
+                      "Path":  "drivers\\iaahcic.inf_amd64_99f6bd58bfe82726\\iaAHCIC.cat",
+                      "SHA256":  "45B241432DC8E9C395E839346E1DA8F1B97B1BEDFA2FFA6E442483F64974A414"
+                  },
+                  {
+                      "Path":  "drivers\\iaahcic.inf_amd64_99f6bd58bfe82726\\iaAHCIC.inf",
+                      "SHA256":  "35222400ED8BA2AFBC6AD6AB2234305E8BA4E6C6414BDD11693CFF8137E760F2"
+                  },
+                  {
+                      "Path":  "drivers\\iaahcic.inf_amd64_99f6bd58bfe82726\\iaStorAC.sys",
+                      "SHA256":  "AFC41DB9F8ACD37A053494EC2ECEF9472080E6ADB726AEA5EC7FA85C8E2C0A7F"
+                  },
+                  {
+                      "Path":  "drivers\\iaahcic.inf_amd64_99f6bd58bfe82726\\RstMwEventLogMsg.dll",
+                      "SHA256":  "B2C4DE481232D2F3BC96B2BF1D63CED529D97143ADB0DFAB5736199059E20F1D"
+                  },
+                  {
+                      "Path":  "drivers\\iaahcic.inf_amd64_99f6bd58bfe82726\\RstMwService.exe",
+                      "SHA256":  "754FD4401AD2CD0C81EB0DD380BE5AA2B49CE6B6C68EEFBE9ED9D4BF952A8752"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_gpio2_adl.inf_amd64_c804e238af0965e6\\iaLPSS2_GPIO2_ADL.cat",
+                      "SHA256":  "0A1053CD6ABC056FADD5644F502A3ED1C156EB317BFF823D6FAB427BEBF02BBC"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_gpio2_adl.inf_amd64_c804e238af0965e6\\iaLPSS2_GPIO2_ADL.inf",
+                      "SHA256":  "0344AC417ACC62625C7C88D7B32BB114BA64D3ADC24E93FA989531F32469D96C"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_gpio2_adl.inf_amd64_c804e238af0965e6\\iaLPSS2_GPIO2_ADL.sys",
+                      "SHA256":  "CB8AB2C2357718BE527E5B70793D5222E8507F2FA50B6836C92CCAC1618A58FE"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_gpio2_adl_n.inf_amd64_464c6121f4b5cae2\\iaLPSS2_GPIO2_ADL_N.cat",
+                      "SHA256":  "3D1F392C2AFD16F143E2222A47C38F6250CE2308336234ED7B03D416B266F00A"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_gpio2_adl_n.inf_amd64_464c6121f4b5cae2\\iaLPSS2_GPIO2_ADL_N.inf",
+                      "SHA256":  "F763690D4D957CB1B4F4476C6691EBD6A5F3754CA3D4490D828B2FB0D76A7CA8"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_gpio2_adl_n.inf_amd64_464c6121f4b5cae2\\iaLPSS2_GPIO2_ADL_N.sys",
+                      "SHA256":  "703355CC956F5CDF7B913915356863655E0D594097CF5C78610E2E327CF070D4"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_gpio2_mtl.inf_amd64_c08e1077091ea765\\iaLPSS2_GPIO2_MTL.cat",
+                      "SHA256":  "92104E62E6C5946C5C9BFD117F2BF80BC21898B4AD38BD7D712AB354459CA887"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_gpio2_mtl.inf_amd64_c08e1077091ea765\\iaLPSS2_GPIO2_MTL.inf",
+                      "SHA256":  "B77F676B340BFAA52467ED98C9E83562680C15E23341CA48F110C4DB1BFF914F"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_gpio2_mtl.inf_amd64_c08e1077091ea765\\iaLPSS2_GPIO2_MTL.sys",
+                      "SHA256":  "3ED3470C3BED1F38F8DAA570B23EFB4D6567D7115D76EC34779BD6EFD33AA5F4"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_gpio2_ptl.inf_amd64_b521add5cca5cd14\\iaLPSS2_GPIO2_PTL.cat",
+                      "SHA256":  "2F63BC460A13157DAC6F807A8B7A105E2A9DD66BF0A31C50F94785F4E03C509E"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_gpio2_ptl.inf_amd64_b521add5cca5cd14\\iaLPSS2_GPIO2_PTL.inf",
+                      "SHA256":  "3AC53320EE3343D37603D4899A13CD0CBBAA9AA676A668EE644CDE9DE1AF6015"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_gpio2_ptl.inf_amd64_b521add5cca5cd14\\iaLPSS2_GPIO2_PTL.sys",
+                      "SHA256":  "48D8DF149778F998155BA021F617160CEE7CB1783E88A43BF5B49E1F5C44D9F3"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_gpio2_tgl.inf_amd64_2546dafe2183e972\\iaLPSS2_GPIO2_TGL.cat",
+                      "SHA256":  "4D59AA09C6146199B0935DFEAC70CCD5762D72E46852632A17DA24F07652819C"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_gpio2_tgl.inf_amd64_2546dafe2183e972\\iaLPSS2_GPIO2_TGL.inf",
+                      "SHA256":  "9BF133AE69D031928129A3247CA8D260EE224859A18EC637530B71166E55D2F4"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_gpio2_tgl.inf_amd64_2546dafe2183e972\\iaLPSS2_GPIO2_TGL.sys",
+                      "SHA256":  "C5B7311BA245566175E478685A152FFD12B3F6D695FA2D4EC7B3BB864287E417"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_adl.inf_amd64_bf2893ea319d70a7\\iaLPSS2_I2C_ADL.cat",
+                      "SHA256":  "CF00447032E736C4E52A54118B327B5E3685231994B2BE6E337F6C9196A25D49"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_adl.inf_amd64_bf2893ea319d70a7\\iaLPSS2_I2C_ADL.inf",
+                      "SHA256":  "C6D8EACCDCE0CD4EBBA68E916A972A2F6B5FEDCB543BDFA0F0D53C9A892BC239"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_adl.inf_amd64_bf2893ea319d70a7\\iaLPSS2_I2C_ADL.sys",
+                      "SHA256":  "2A91B2B648326877964D24303B0AE30FF67F35ABD1C88736E8A8FABC4E363E07"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_adl_n.inf_amd64_aac25f125f308270\\iaLPSS2_I2C_ADL_N.cat",
+                      "SHA256":  "23E6A3D14374A7A0DF341C8E54C2DC6B27EE606D0A0300B3B7F1AA19C04F5DF8"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_adl_n.inf_amd64_aac25f125f308270\\iaLPSS2_I2C_ADL_N.inf",
+                      "SHA256":  "C95F4508418C788DD15E199B4AC5CFAE0EB1D584F7ACC4862239BA80DDC3B453"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_adl_n.inf_amd64_aac25f125f308270\\iaLPSS2_I2C_ADL_N.sys",
+                      "SHA256":  "E28D2CEDB5A2519789B18275EC710B13795E6E2723E6E68EA11CE059C8BF0D2B"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_lnl.inf_amd64_fdea93cc9d180574\\iaLPSS2_I2C_LNL.cat",
+                      "SHA256":  "34E034BCAC3BF3577AFA69CD63AAB99555CC145C679ADF68E5ACABCA09C9DA58"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_lnl.inf_amd64_fdea93cc9d180574\\iaLPSS2_I2C_LNL.inf",
+                      "SHA256":  "CA39BFD2462290A86DB66A180D6CCE2E9568F42C302DF1D5AB71B6F96F6FB8C3"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_lnl.inf_amd64_fdea93cc9d180574\\iaLPSS2_I2C_LNL.sys",
+                      "SHA256":  "D7E957108A706BAFCCB2E40F925127AFEA77072B45C0B04F5D0C58AA20AF4E35"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_mtl.inf_amd64_5a68757fc3557794\\iaLPSS2_I2C_MTL.cat",
+                      "SHA256":  "8FD375DE4D62FB600002B529567403943C6D53384209B136295C541FD5A9D851"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_mtl.inf_amd64_5a68757fc3557794\\iaLPSS2_I2C_MTL.inf",
+                      "SHA256":  "9B37C11CD944336F19BA8C8C840F3F38D99070FF3AB55BD9ED9C4C09B5264EF5"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_mtl.inf_amd64_5a68757fc3557794\\iaLPSS2_I2C_MTL.sys",
+                      "SHA256":  "F94ECB1FD0C446BF6DE03585400EB2BB6A6DA538849068AF1EC2D0F783E2B2A5"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_ptl.inf_amd64_fec443de9e1c5416\\iaLPSS2_I2C_PTL.cat",
+                      "SHA256":  "E3CAD168D5A94D92A7AAC38985581807478DD824D2DB9E608D730CDE6B735B70"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_ptl.inf_amd64_fec443de9e1c5416\\iaLPSS2_I2C_PTL.inf",
+                      "SHA256":  "F12370F458D1028910D4CD1160F085C471707E0D0F7E6329E34BE26F8C438773"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_ptl.inf_amd64_fec443de9e1c5416\\iaLPSS2_I2C_PTL.sys",
+                      "SHA256":  "E858014F8C5DBF710DCA6E0A3562C88DE94212EBB484E765978F69F1A647D7F6"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_tgl.inf_amd64_1308f85f1b0adf27\\iaLPSS2_I2C_TGL.cat",
+                      "SHA256":  "8AEBB874C7A8390F0118BBAD04AD02FB2EEC17F79A22DF672734F14287362F2B"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_tgl.inf_amd64_1308f85f1b0adf27\\iaLPSS2_I2C_TGL.inf",
+                      "SHA256":  "F4F34C5FB91E8751D015322F1B8D989E53D1BCBA71E909F50B905F0312DA1285"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i2c_tgl.inf_amd64_1308f85f1b0adf27\\iaLPSS2_I2C_TGL.sys",
+                      "SHA256":  "C89DC12EE639E08C329E5BD08FEE4FEEE20D9C0269955A768AE61A26EF5C82D8"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i3c_lnl.inf_amd64_883b595e64abc5c4\\iaLPSS2_I3C_LNL.cat",
+                      "SHA256":  "69976E977E15AD3EA6E4F2501B023280CF3FE25CDF3DF92266A52AF81F3D6FFC"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i3c_lnl.inf_amd64_883b595e64abc5c4\\iaLPSS2_I3C_LNL.inf",
+                      "SHA256":  "4253D70C2A985423CE759D3ACCC7E94C3D446B10B9EE3C666CAD9A5EF181896C"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i3c_lnl.inf_amd64_883b595e64abc5c4\\iaLPSS2_I3C_LNL.sys",
+                      "SHA256":  "0499E952407A7F15AA6733B8F196D00BC4C17CF32B926E99C74455AB9D3BBCFE"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i3c_mtl.inf_amd64_2e6dcf2b7d056d5f\\iaLPSS2_I3C_MTL.cat",
+                      "SHA256":  "19B74E55A716F9889A6F82AF9639BA7583B0CC37F8A9B92F920F8117AD40FE11"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i3c_mtl.inf_amd64_2e6dcf2b7d056d5f\\iaLPSS2_I3C_MTL.inf",
+                      "SHA256":  "20DE1F00EC15910BDC3AFD72B51B1112D707B2DBC10BFF90FB08CC4249D366B6"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i3c_mtl.inf_amd64_2e6dcf2b7d056d5f\\iaLPSS2_I3C_MTL.sys",
+                      "SHA256":  "820207D590FC214566EAA16416BF2D9C992831130B9ED64E5369ABEC07DF3C77"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i3c_ptl.inf_amd64_340f3d5d38246a28\\iaLPSS2_I3C_PTL.cat",
+                      "SHA256":  "B8F4767EB47A5E9D4F2FB5F4F3927A52E7AB3C0D02637DAB40FCD259CCD0EB91"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i3c_ptl.inf_amd64_340f3d5d38246a28\\iaLPSS2_I3C_PTL.inf",
+                      "SHA256":  "4347E144D67DE4099E0091E5C30CD8CB9D035EE2469D9DC599DC881ACAB12B54"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_i3c_ptl.inf_amd64_340f3d5d38246a28\\iaLPSS2_I3C_PTL.sys",
+                      "SHA256":  "65CD680D41FA4DF329E3E5801CA69F210C64269CC8D1BE853DD69BD77548BC72"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_adl.inf_amd64_c6da750d5b26e25f\\iaLPSS2_SPI_ADL.cat",
+                      "SHA256":  "10831D445C3D9814DA46DDB0A9FF413505CEA311E8FD719B7409762CF642033F"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_adl.inf_amd64_c6da750d5b26e25f\\iaLPSS2_SPI_ADL.inf",
+                      "SHA256":  "E115921977109859DF42DFA0CD6D33D7E817F68767278DB129949033498F2189"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_adl.inf_amd64_c6da750d5b26e25f\\iaLPSS2_SPI_ADL.sys",
+                      "SHA256":  "A5DD6CC15350AB804091B24809F52ED295C24016F9C8ED35CCFB385A1F827895"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_adl_n.inf_amd64_5f26a9a4e6c8bb0c\\iaLPSS2_SPI_ADL_N.cat",
+                      "SHA256":  "15B8B465825C6E92710C643CBA77740537521E73BE48CACA1FB0FAC1117B247B"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_adl_n.inf_amd64_5f26a9a4e6c8bb0c\\iaLPSS2_SPI_ADL_N.inf",
+                      "SHA256":  "598406DBE03C3CC5A330C2F01A34D85106601223967B39C526ECB27BC1DB02DE"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_adl_n.inf_amd64_5f26a9a4e6c8bb0c\\iaLPSS2_SPI_ADL_N.sys",
+                      "SHA256":  "42230F3435CC806D33349405C3AC9C4C3B8E4862518F65E4546763E35EF4588F"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_lnl.inf_amd64_16d5541ebe2f2643\\iaLPSS2_SPI_LNL.cat",
+                      "SHA256":  "5EFEC3ABFC919152E61406F9A53FA1CC07158ADAA6F9DE63E3DF53E342F86DE3"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_lnl.inf_amd64_16d5541ebe2f2643\\iaLPSS2_SPI_LNL.inf",
+                      "SHA256":  "D28C86E682A611F6E7EF0BD1184069B3BBDFEB620395D8921EFB0CC8B21AE98C"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_lnl.inf_amd64_16d5541ebe2f2643\\iaLPSS2_SPI_LNL.sys",
+                      "SHA256":  "40E14337BDB55D49304A2A454F15B3B5137CC494612A232FB9E5A735D99E518A"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_mtl.inf_amd64_6642fd3ab134e7f0\\iaLPSS2_SPI_MTL.cat",
+                      "SHA256":  "4425062616D554905A4810511A39B4CF130F098F16F116A9EA4F4747118CE317"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_mtl.inf_amd64_6642fd3ab134e7f0\\iaLPSS2_SPI_MTL.inf",
+                      "SHA256":  "C08095EBFCCFBDC24FE339B79F6523D4CA1A13FF057B95E16EC40B0AB48D006B"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_mtl.inf_amd64_6642fd3ab134e7f0\\iaLPSS2_SPI_MTL.sys",
+                      "SHA256":  "A9E5AFAA3788A56E04349B2E57FAE9AC27AAA2489EAEE8013312EB2606CBB7AB"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_ptl.inf_amd64_e85b7879f97712be\\iaLPSS2_SPI_PTL.cat",
+                      "SHA256":  "B7B14544DD72D2D49CC432FE14D4B26744804184643CDB4547B70250C89A1F47"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_ptl.inf_amd64_e85b7879f97712be\\iaLPSS2_SPI_PTL.inf",
+                      "SHA256":  "5FF4A141114508909941AC7FC704996C69463A88830998856FF93D9054A7E438"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_ptl.inf_amd64_e85b7879f97712be\\iaLPSS2_SPI_PTL.sys",
+                      "SHA256":  "12414BCB9347AE42492D71113D1D4024886928A1B62C1657234CCBEECA3F4DE9"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_tgl.inf_amd64_fc1ed3a5a1d514f2\\iaLPSS2_SPI_TGL.cat",
+                      "SHA256":  "28024423D7096D0E4E59BDC4B2BFF656E76F870DCB78054E618B799D762A23C8"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_tgl.inf_amd64_fc1ed3a5a1d514f2\\iaLPSS2_SPI_TGL.inf",
+                      "SHA256":  "6E9FBC510C038B7A1C5BF80294A78071C455EE78E7AA646385FA31E41B514C16"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_spi_tgl.inf_amd64_fc1ed3a5a1d514f2\\iaLPSS2_SPI_TGL.sys",
+                      "SHA256":  "F8586E68B8555753E16CBECE50345716197C81535A69F02C486653CB3CCAC2AD"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_adl.inf_amd64_783134e535750bf8\\iaLPSS2_UART2_ADL.cat",
+                      "SHA256":  "70A6ADB5DA4771A54CFD330F25A33920545FB809DF4E1ED0F76C4D4C14E6E370"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_adl.inf_amd64_783134e535750bf8\\iaLPSS2_UART2_ADL.inf",
+                      "SHA256":  "06F8B1D24D4B6697E1DBF6D2918808B82806B6661DD3EFA8DB7B14A9E7A4AFC2"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_adl.inf_amd64_783134e535750bf8\\iaLPSS2_UART2_ADL.sys",
+                      "SHA256":  "01B28D3B7AD26ECD98134F57EE038AB29A45947D094FD80D0470C0D25C1AFFC0"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_adl_n.inf_amd64_535a958e35c7aee5\\iaLPSS2_UART2_ADL_N.cat",
+                      "SHA256":  "A2830B2B96B4E8B2FA7D59C258E61A0DEB726C7126ED92F1C7A9A67DB125F970"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_adl_n.inf_amd64_535a958e35c7aee5\\iaLPSS2_UART2_ADL_N.inf",
+                      "SHA256":  "ED8DCA055909C053AF9F93732DB855AE5C35103ACD7C6D33D343B81E23499F49"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_adl_n.inf_amd64_535a958e35c7aee5\\iaLPSS2_UART2_ADL_N.sys",
+                      "SHA256":  "A7554B6F5E67EF52DE6A863F916C8D1ABAFC434844310891A4BF2DAA3F3C801C"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_lnl.inf_amd64_22b4562b7de5bb91\\iaLPSS2_UART2_LNL.cat",
+                      "SHA256":  "F16FC83F49C8D6471EF30CF22006F09652994C7C2F0CFD8015BE17AA874C452D"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_lnl.inf_amd64_22b4562b7de5bb91\\iaLPSS2_UART2_LNL.inf",
+                      "SHA256":  "9226918761E25369A627DE4B9B6C59C79F8052BF67A1CC73CA78D7682540FD97"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_lnl.inf_amd64_22b4562b7de5bb91\\iaLPSS2_UART2_LNL.sys",
+                      "SHA256":  "7F4C2C120D8FD85F3D499723ED9643F03DF13D5F281B768787698A7DDC4E3C86"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_mtl.inf_amd64_66a584e7eeddf08d\\iaLPSS2_UART2_MTL.cat",
+                      "SHA256":  "9A26837937A1CF144E666DBE5B7B905C1BA51BEB86EED267CBD70B913D1A6A6E"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_mtl.inf_amd64_66a584e7eeddf08d\\iaLPSS2_UART2_MTL.inf",
+                      "SHA256":  "41BE366942690DE06DC2656AAADB03A2ADEAD564836FABDB74468FEB94578881"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_mtl.inf_amd64_66a584e7eeddf08d\\iaLPSS2_UART2_MTL.sys",
+                      "SHA256":  "98A6CD4AC9365F7FBECBC5835693E7BA105C8A3C7ACECDA67EAA3AADA39E4B1E"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_ptl.inf_amd64_f68e53f025b664d5\\iaLPSS2_UART2_PTL.cat",
+                      "SHA256":  "C8658A018389FF99F7E4C2C9BCFE678FA4011EBCAD88061DD0FE6175649B36DC"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_ptl.inf_amd64_f68e53f025b664d5\\iaLPSS2_UART2_PTL.inf",
+                      "SHA256":  "789C6672F7ED0A0583217E1F36F16486423B9A20E20D5A42973C5F0A2BD0E931"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_ptl.inf_amd64_f68e53f025b664d5\\iaLPSS2_UART2_PTL.sys",
+                      "SHA256":  "E16045E788E00E3E73894047C1223A687DC64DB63512B8E52BAE75E0E1866A94"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_tgl.inf_amd64_cd8c3a141c1b1284\\iaLPSS2_UART2_TGL.cat",
+                      "SHA256":  "287A1AEBF41B052C802B4CA31C28ADD08203C3C889E44A2CCC995A163C559F70"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_tgl.inf_amd64_cd8c3a141c1b1284\\iaLPSS2_UART2_TGL.inf",
+                      "SHA256":  "FBA3F4F179D69E6068E4F9C26B0BD57350724862D1F251B15FE2B60648F55173"
+                  },
+                  {
+                      "Path":  "drivers\\ialpss2_uart2_tgl.inf_amd64_cd8c3a141c1b1284\\iaLPSS2_UART2_TGL.sys",
+                      "SHA256":  "712666D0AE0005989477913CE6E5A1DEF244F679797B87460C99679B26FBB86A"
+                  },
+                  {
+                      "Path":  "drivers\\iastorvd.inf_amd64_19.5.2.1049\\iaStorVD.cat",
+                      "SHA256":  "EF72E15E7627F14AF8C2D39749DEFDBC1CBFACD84FE6C634AAECEAEE58A2C6F7"
+                  },
+                  {
+                      "Path":  "drivers\\iastorvd.inf_amd64_19.5.2.1049\\iaStorVD.inf",
+                      "SHA256":  "D7D604358695E4532E23BE381A42199A598E5D15B18A3B50116425597FAADDEC"
+                  },
+                  {
+                      "Path":  "drivers\\iastorvd.inf_amd64_19.5.2.1049\\iaStorVD.sys",
+                      "SHA256":  "1B24EE9EAC89D8B4E3F9AA01591DC3C454D2A98EFBF34C7B65E50080CCF91932"
+                  },
+                  {
+                      "Path":  "drivers\\iastorvd.inf_amd64_19.5.2.1049\\RstMwEventLogMsg.dll",
+                      "SHA256":  "85BE172D076747FAE0D906B3DAB7A418C2CBB08CBE05F184898E1AD8FBBDE737"
+                  },
+                  {
+                      "Path":  "drivers\\iastorvd.inf_amd64_19.5.2.1049\\RstMwService.exe",
+                      "SHA256":  "040D2971D96DFA9B34A05F8A08EDB9411A6E7451B2DC685C8D70A2773894761E"
+                  },
+                  {
+                      "Path":  "drivers\\intelthcbase.inf_amd64_3.0.0.279\\IntelTHCBase.cat",
+                      "SHA256":  "6F9C1F19A2CDF50CB29362F348BF581E354538197CF20BBD9C135C17998C4AE4"
+                  },
+                  {
+                      "Path":  "drivers\\intelthcbase.inf_amd64_3.0.0.279\\IntelTHCBase.inf",
+                      "SHA256":  "A487AFD76742BC3A86C9EE24AC3BC7B4EB295AAD3445FD0C30EDABE6E9A162D4"
+                  },
+                  {
+                      "Path":  "drivers\\intelthcbase.inf_amd64_3.0.0.279\\IntelTHCBase.sys",
+                      "SHA256":  "10644FCFC1DBCCE10899F9F68E36A9FA2DF2220B15A1BBFFB4877FCFE852EE10"
+                  },
+                  {
+                      "Path":  "drivers\\megasas35.inf_amd64_e67192c87a6c5392\\megasas35.cat",
+                      "SHA256":  "1F4DDC76031A69570C5E42CCFA847A851EA60A1B6D53B7DF495089568DD340A5"
+                  },
+                  {
+                      "Path":  "drivers\\megasas35.inf_amd64_e67192c87a6c5392\\MegaSas35.inf",
+                      "SHA256":  "DBE33FC19F35E4C8246D70040670A9132159E25CA24DD71CA057FEFEB2CB9D7B"
+                  },
+                  {
+                      "Path":  "drivers\\megasas35.inf_amd64_e67192c87a6c5392\\megasas35.sys",
+                      "SHA256":  "06C7D54F4714CD928287B534644512017E99DB8A9628C52AA0963AF201F72962"
+                  },
+                  {
+                      "Path":  "drivers\\nodev.inf_amd64_c8601ce6f13ad655\\megasas35.cat",
+                      "SHA256":  "1F4DDC76031A69570C5E42CCFA847A851EA60A1B6D53B7DF495089568DD340A5"
+                  },
+                  {
+                      "Path":  "drivers\\nodev.inf_amd64_c8601ce6f13ad655\\nodev.inf",
+                      "SHA256":  "29A01485103DC617DB7251E8EC00F7DD5EA64D9428359C94679FCD6EF6B5AA8B"
+                  },
+                  {
+                      "Path":  "drivers\\ptpfilter.inf_amd64_5faf986581580d5c\\PTPFilter.cat",
+                      "SHA256":  "95560DC25769F43B01AC0729B86A633349ED0A4CCBB96708B17E5D5577B3B0FF"
+                  },
+                  {
+                      "Path":  "drivers\\ptpfilter.inf_amd64_5faf986581580d5c\\ptpfilter.inf",
+                      "SHA256":  "8B6B7006B2193F71CA0D414CDBA215F30787151F08538C368204B116BF7CBC52"
+                  },
+                  {
+                      "Path":  "drivers\\ptpfilter.inf_amd64_5faf986581580d5c\\PTPFilter.sys",
+                      "SHA256":  "E9A4EA8CD81B519B3A794CA27B7C868835D4D441974355597789A52BE0D038D9"
+                  },
+                  {
+                      "Path":  "drivers\\rcbottom.inf_amd64_5ac295aa36ae7078\\rcbottom.cat",
+                      "SHA256":  "A861E0CCB5FEB85CC867F365B9413F9B62680AEB1216DD0A594FBCC19D79AACB"
+                  },
+                  {
+                      "Path":  "drivers\\rcbottom.inf_amd64_5ac295aa36ae7078\\rcbottom.inf",
+                      "SHA256":  "BFE80010D3EF21CE7BD5E75FDE645903565871E17A5EC8FEADF1BC7C5FA282E7"
+                  },
+                  {
+                      "Path":  "drivers\\rcbottom.inf_amd64_5ac295aa36ae7078\\rcbottom.sys",
+                      "SHA256":  "E035E08D19B0B28038D4312F7D2CBED933D7CEBA09D4CF34DFA0F5FCAFC92342"
+                  },
+                  {
+                      "Path":  "drivers\\rcraid.inf_amd64_0dcc17f64382c81e\\rcraid.cat",
+                      "SHA256":  "7E532B8B316CC5F3CC1BC3A94575D82BD3DF01A3AF8C4BE04DE7C53EA4AC1CAD"
+                  },
+                  {
+                      "Path":  "drivers\\rcraid.inf_amd64_0dcc17f64382c81e\\rcraid.inf",
+                      "SHA256":  "D41125BEA7D0A67EF7249A6610B1BEA3D50A4D38C5B0DD0A338F6CF0263D120A"
+                  },
+                  {
+                      "Path":  "drivers\\rcraid.inf_amd64_0dcc17f64382c81e\\rcraid.sys",
+                      "SHA256":  "247C70C9448AE7B0287D806638EAB6B3C7293C22D2791BADAA8B6AE7EB8AD0FC"
+                  },
+                  {
+                      "Path":  "drivers\\rtsperlnv.inf_amd64_4254c225f1484f97\\RsCRIcon.dll",
+                      "SHA256":  "42C6FF6B6898E4DB9523403CC3C2A566F7CB5D5FA755C7E557E83744E24292D4"
+                  },
+                  {
+                      "Path":  "drivers\\rtsperlnv.inf_amd64_4254c225f1484f97\\RtsPer.sys",
+                      "SHA256":  "826CE808B18F97C2AAB4343124E75C2EF94BCBD235CA09CED7504A951B5DB77E"
+                  },
+                  {
+                      "Path":  "drivers\\rtsperlnv.inf_amd64_4254c225f1484f97\\RtsPer64.cat",
+                      "SHA256":  "00FE8CFD6A5A43733F1DF820B7583C4074630AE63DAB5AC4B6B9D3A6ACD99CA9"
+                  },
+                  {
+                      "Path":  "drivers\\rtsperlnv.inf_amd64_4254c225f1484f97\\RtsPerLNV.inf",
+                      "SHA256":  "22334EEBDF472C1017A00FEB3DB335076223789ACFA9D9D71B5C93B7C30B1186"
+                  },
+                  {
+                      "Path":  "drivers\\storufs.inf_amd64_381f9d1e4fd3a999\\storufs.inf",
+                      "SHA256":  "8780F6A7B6AE624C49BAF630DBD7FD33B279BDC710ADF5C514C2F381B816F1C9"
+                  },
+                  {
+                      "Path":  "drivers\\storufs.inf_amd64_381f9d1e4fd3a999\\storufs.sys",
+                      "SHA256":  "6D84C18B796003238436C17D668882EA7831DC2C96D3944148E50D168E63204F"
+                  },
+                  {
+                      "Path":  "drivers\\surfacebattery.inf_amd64_2.117.139.0\\SurfaceBattery.cat",
+                      "SHA256":  "6BFC5AA02E396C5DBD3D1DE2C518F5F79BB0F725E5F19439AF0E645FEE412FCE"
+                  },
+                  {
+                      "Path":  "drivers\\surfacebattery.inf_amd64_2.117.139.0\\SurfaceBattery.inf",
+                      "SHA256":  "EA9E3A2F70F7C3C6907AF10DC3D5AB25F1164BFC5F9A10AEE03F06D515F24C22"
+                  },
+                  {
+                      "Path":  "drivers\\surfacebattery.inf_amd64_2.117.139.0\\SurfaceBattery.sys",
+                      "SHA256":  "A486C59BAB7E792A6F86072F2DBC2A7CE3D7FF9D4D92C1DCDFA09586460B4115"
+                  },
+                  {
+                      "Path":  "drivers\\surfacehidminidriver.inf_amd64_3.98.5.0\\SurfaceHidMiniDriver.cat",
+                      "SHA256":  "43ACF7AB368EEDBE3916187E8FB1DE8459B552C2713959711E022E2AA1D0D16E"
+                  },
+                  {
+                      "Path":  "drivers\\surfacehidminidriver.inf_amd64_3.98.5.0\\SurfaceHidMiniDriver.inf",
+                      "SHA256":  "64FD1C95F59E1221E79FDF4D7DC0FA520783867B2A3048A88CB98F754732ADCC"
+                  },
+                  {
+                      "Path":  "drivers\\surfacehidminidriver.inf_amd64_3.98.5.0\\SurfaceHidMiniDriver.sys",
+                      "SHA256":  "510BA90D77F8528641585C282E156A37087D8DD766F305DAA037BB6EC0B3EE03"
+                  },
+                  {
+                      "Path":  "drivers\\surfaceintegrationdriver.inf_amd64_93.52.12.0\\Surface.Power.Policy.Defaults.ppkg",
+                      "SHA256":  "AC48FB74AF79F0586D088F62E242D1FEE8656CF9F2AD045F37160A83F2E40CDB"
+                  },
+                  {
+                      "Path":  "drivers\\surfaceintegrationdriver.inf_amd64_93.52.12.0\\Surface.Power.Policy.WIN10.Defaults.ppkg",
+                      "SHA256":  "ACB34F23ED648203C4E35043C35E8AE40A23E66F4462C643B2A1DFCC9A71BF68"
+                  },
+                  {
+                      "Path":  "drivers\\surfaceintegrationdriver.inf_amd64_93.52.12.0\\SurfaceIntegrationDriver.cat",
+                      "SHA256":  "9766EBE43CCE4639A7F35F5ED69849D6C26A490848A435723FBB25EDC99698C0"
+                  },
+                  {
+                      "Path":  "drivers\\surfaceintegrationdriver.inf_amd64_93.52.12.0\\SurfaceIntegrationDriver.inf",
+                      "SHA256":  "72E51ADE8675D6694496A4065D2C0D393C316702118D3D21888E3BECCFBDFCB8"
+                  },
+                  {
+                      "Path":  "drivers\\surfaceintegrationdriver.inf_amd64_93.52.12.0\\SurfaceIntegrationDriver.sys",
+                      "SHA256":  "385CF1AE1D4901D16116DBF1D929B786158DFCFB29E5EB05BFDA0250D28815B7"
+                  },
+                  {
+                      "Path":  "drivers\\surfaceserialhubdriver.inf_amd64_9.166.37.0\\SurfaceSerialHubDriver.cat",
+                      "SHA256":  "878B02BFC75390A9AC61921A918F42B8E41DC9138E25EB4DC8F50C12FE62D405"
+                  },
+                  {
+                      "Path":  "drivers\\surfaceserialhubdriver.inf_amd64_9.166.37.0\\SurfaceSerialHubDriver.inf",
+                      "SHA256":  "5291F42528269D920FFC610C1D2D95127ACA9B5D27FE9A6208BA6A43A41A0DD2"
+                  },
+                  {
+                      "Path":  "drivers\\surfaceserialhubdriver.inf_amd64_9.166.37.0\\SurfaceSerialHubDriver.sys",
+                      "SHA256":  "50650F8B6C139299C2435A5E261BC2E1C15B20E0D6040B023DC9CF126BDA4429"
+                  },
+                  {
+                      "Path":  "drivers\\synpd.inf_amd64_bf646ce1bd88d1f3\\SynCOM.dll",
+                      "SHA256":  "530375B243611F729F15A7464DF929CC6572797AC425BE40CD33C06C6A28F324"
+                  },
+                  {
+                      "Path":  "drivers\\synpd.inf_amd64_bf646ce1bd88d1f3\\SynPD.inf",
+                      "SHA256":  "3B016D0D04E4903851E8B0775A719AE98D00EBCF496C1F096E436C2E7BAA5B66"
+                  },
+                  {
+                      "Path":  "drivers\\synpd.inf_amd64_bf646ce1bd88d1f3\\SynTP.cat",
+                      "SHA256":  "8E9144B40A1390B825FBB24DE3BE8F3D31B3A35C31BE6ECC37FB6524825FE043"
+                  },
+                  {
+                      "Path":  "drivers\\synpd.inf_amd64_bf646ce1bd88d1f3\\SynTPAPI.dll",
+                      "SHA256":  "818B50F3E977B990AA0AFAAD00B6D3A822078DCC0770752F8BFA4CF9059049E9"
+                  },
+                  {
+                      "Path":  "drivers\\synpd.inf_amd64_bf646ce1bd88d1f3\\SynTPCpl.dll",
+                      "SHA256":  "D9E82BB828A459CFACECB0FDA152A2E5B74A5FA1AD7FF21059098454D33B1A43"
+                  },
+                  {
+                      "Path":  "drivers\\synpd.inf_amd64_bf646ce1bd88d1f3\\SynTPHelper.exe",
+                      "SHA256":  "BFD0C87A13F8E199DA139C056040C78F8DBCF758A34D8B6825BA53663A760313"
+                  },
+                  {
+                      "Path":  "drivers\\synpd.inf_amd64_bf646ce1bd88d1f3\\SynTPRes.dll",
+                      "SHA256":  "9957BC4FDF74818106490AE76A4320CE370E1DFFE0E278841A3CBB3201F8C157"
+                  },
+                  {
+                      "Path":  "drivers\\synpd.inf_amd64_bf646ce1bd88d1f3\\SynTPUWP.sys",
+                      "SHA256":  "6C7C3C114320EBB8ADC87E363AD0A6AA86925CDC503EA596F9859896A9B51287"
+                  },
+                  {
+                      "Path":  "drivers\\synpd.inf_amd64_bf646ce1bd88d1f3\\SynUWPEnh.exe",
+                      "SHA256":  "20822627A69FC4C736E8DC5856FAE519316931F1FD9B3583BB5E9051E30679D4"
+                  },
+                  {
+                      "Path":  "drivers\\synptphid.inf_amd64_c6f24f2afb8dd411\\synptphid.inf",
+                      "SHA256":  "E52F2995AD1143995B1BF4224CE3C2AD254A210007C54BB0597D3F21F3E823B6"
+                  },
+                  {
+                      "Path":  "drivers\\synptphid.inf_amd64_c6f24f2afb8dd411\\SynPTPHIDUWP.sys",
+                      "SHA256":  "D7EC3B8301064FD6A56D8552A89BFCF88EB96AD932981F4D26D3BFB019D63D43"
+                  },
+                  {
+                      "Path":  "drivers\\synptphid.inf_amd64_c6f24f2afb8dd411\\SynTP.cat",
+                      "SHA256":  "8E9144B40A1390B825FBB24DE3BE8F3D31B3A35C31BE6ECC37FB6524825FE043"
+                  },
+                  {
+                      "Path":  "drivers\\synservice.inf_amd64_56e0c88296223eb9\\synservice.inf",
+                      "SHA256":  "99D4E9841772630114D368BD3F4B115E950171EF39D41DE33813C80485D83E36"
+                  },
+                  {
+                      "Path":  "drivers\\synservice.inf_amd64_56e0c88296223eb9\\SynTP.cat",
+                      "SHA256":  "8E9144B40A1390B825FBB24DE3BE8F3D31B3A35C31BE6ECC37FB6524825FE043"
+                  },
+                  {
+                      "Path":  "drivers\\synservice.inf_amd64_56e0c88296223eb9\\SynTPEnhService.exe",
+                      "SHA256":  "8A82E750E2A20E038285A9D16EC63621EE3A44314B3F2A004D646C22C9CB4BAA"
+                  },
+                  {
+                      "Path":  "drivers\\synservice.inf_amd64_56e0c88296223eb9\\UMDFDFX.dll",
+                      "SHA256":  "3079988FD82590BB61BFF40D1038CCFE5DA6D6724EC0FD8C639F5A6DE75A41C5"
+                  },
+                  {
+                      "Path":  "drivers\\synuwpcomponent.inf_amd64_ac418cd527f84c00\\SynTP.cat",
+                      "SHA256":  "8E9144B40A1390B825FBB24DE3BE8F3D31B3A35C31BE6ECC37FB6524825FE043"
+                  },
+                  {
+                      "Path":  "drivers\\synuwpcomponent.inf_amd64_ac418cd527f84c00\\synuwpcomponent.inf",
+                      "SHA256":  "07DA87F72BCF748753E3E2B354CC97F50E4CDE2EE4E5E9C78928C9ECEA000B41"
+                  },
+                  {
+                      "Path":  "drivers\\synuwpcomponent.inf_amd64_ac418cd527f84c00\\UMDFDFX.dll",
+                      "SHA256":  "3079988FD82590BB61BFF40D1038CCFE5DA6D6724EC0FD8C639F5A6DE75A41C5"
+                  },
+                  {
+                      "Path":  "icons\\BitLockerUnlock.ico",
+                      "SHA256":  "9198361027E1909D2CC8918DA4F5ED2EC2726148DA162B792B84DBE66277829A"
+                  },
+                  {
+                      "Path":  "icons\\BitQuery.ico",
+                      "SHA256":  "9BB2D72A8333046568AA90C9CCB489CFE38C085A4F37D97D9F157D54AD61479E"
+                  },
+                  {
+                      "Path":  "icons\\DiskImager.ico",
+                      "SHA256":  "22B3420FEB7745AE22639B162DBFB06321EE491E30F282CA5553719812D82942"
+                  },
+                  {
+                      "Path":  "icons\\DiskTool.ico",
+                      "SHA256":  "B46C310A71F4468C7754F2D68D6A8F32C6EA9B03D78D3DE80B2764C188E07969"
+                  },
+                  {
+                      "Path":  "icons\\FileExplorer.ico",
+                      "SHA256":  "CBE48961DCEADC9822C4B86481DD782D19065686E3C97D3067E21E8C44468882"
+                  },
+                  {
+                      "Path":  "icons\\FTKImager.ico",
+                      "SHA256":  "7982FCF3EC192D3215010844543327C7D11CBD6FC4C3E9444A76580581505E69"
+                  },
+                  {
+                      "Path":  "icons\\GeckoFEBuilder.ico",
+                      "SHA256":  "DE437932895BA4F8AA29CA82F59AC1CDE8CEC3D065C62BEE580835922E7EC0FF"
+                  },
+                  {
+                      "Path":  "icons\\GeckoFEDesktop.ico",
+                      "SHA256":  "F5EEB539DA66C42BFC5AF70BE2F6ACC92183A191D0D65F010FE56751A9B47BD6"
+                  },
+                  {
+                      "Path":  "icons\\Help.ico",
+                      "SHA256":  "69817AB8C708100E2024F0F91C88FC44F61DFC2EF35DDA3F1ECF9C3786D39997"
+                  },
+                  {
+                      "Path":  "icons\\HelpCircle.ico",
+                      "SHA256":  "6009FEA0A749043F06DC2DB656357AB02FEB078238F3CEE01EEAC22E69C8A4CE"
+                  },
+                  {
+                      "Path":  "icons\\Shutdown.ico",
+                      "SHA256":  "54FB5EE1ADC50CCA91FC322231FA97C351ADA00B06FDE6463A0E3F2834716BC4"
+                  },
+                  {
+                      "Path":  "bitquery\\BitQuery.bat",
+                      "SHA256":  "0222ED378CD9834BDCB66E85DAEE17C6981A091709EAFB21DF6A8C5DDD92193B"
+                  },
+                  {
+                      "Path":  "bitquery\\tpm-vendors.json",
+                      "SHA256":  "0255F8C1D8B70AB10102530F263A099F5D6017986223E9B10D99F43F65777BCB"
+                  },
+                  {
+                      "Path":  "fonts\\OFL.txt",
+                      "SHA256":  "87A330D2F56CFE470431EED7996FA5423F694C79E2AD7C4C515AC75BC9A340D6"
+                  },
+                  {
+                      "Path":  "fonts\\OpenSans-Bold.ttf",
+                      "SHA256":  "27DA758F4DCAC9A65ABE914C13B463B42982B9909BC65713424099F4810BD1E6"
+                  },
+                  {
+                      "Path":  "fonts\\OpenSans-BoldItalic.ttf",
+                      "SHA256":  "D672A770037104B6AF45E1336B3D3C1729C8AEA940F81E010F5A8A7319C29A21"
+                  },
+                  {
+                      "Path":  "fonts\\OpenSans-Italic.ttf",
+                      "SHA256":  "93BC1BB6ABF4E6B7C75D7131714061D5B57CC478ABCABE4CB3519BB38FB917AA"
+                  },
+                  {
+                      "Path":  "fonts\\OpenSans-Regular.ttf",
+                      "SHA256":  "C53ACEEA2DCF5B4098099C0C4D0A061D17E178A049317B42A422B1A9F7F8EB59"
+                  }
+              ]
+}

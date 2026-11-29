@@ -1,0 +1,19 @@
+{
+  "_about": "TPM vendor IDs (TCG TPM Vendor ID Registry) and the kind of TPM each is known for. The registry does not state the kind; this is GeckoFE's inference. A vendor listed under neither shows as Unknown type. Read by Disk Tool and BitQuery. After editing, run Update-CleanInputManifest.ps1 and rebuild.",
+  "Discrete": {
+    "IFX": "Infineon",
+    "NTC": "Nuvoton",
+    "STM": "STMicroelectronics",
+    "NSG": "NSING",
+    "ATML": "Atmel",
+    "NTZ": "Nationz",
+    "SNS": "Sinosun",
+    "NSM": "National Semiconductor",
+    "WEC": "Winbond"
+  },
+  "Firmware": {
+    "INTC": "Intel PTT",
+    "AMD": "AMD fTPM",
+    "MSFT": "Microsoft (Pluton, or a virtual machine's TPM)"
+  }
+}

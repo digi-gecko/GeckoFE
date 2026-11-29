@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Console test runner: GeckoFE.Tests.exe <path-to-geckoimager.exe>. Not deployed to the image. -->
+  <PropertyGroup>
+    <AssemblyName>GeckoFE.Tests</AssemblyName>
+    <OutputType>Exe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Common\GeckoFE.Common.csproj" />
+    <ProjectReference Include="..\DiskImager\DiskImager.csproj" />
+    <ProjectReference Include="..\DiskTool\DiskTool.csproj" />
+    <ProjectReference Include="..\Desktop\GeckoFE.Desktop.csproj" />
+    <ProjectReference Include="..\Builder\GeckoFE.Builder.csproj" />
+    <ProjectReference Include="..\Help\GeckoFE.Help.csproj" />
+    <ProjectReference Include="..\BitLocker\GeckoFE.BitLocker.csproj" />
+  </ItemGroup>
+</Project>

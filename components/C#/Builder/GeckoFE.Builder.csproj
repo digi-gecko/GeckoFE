@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- GeckoFE Builder: GeckoFE Builder's window for building boot media without PowerShell.
+       Runs on the user's Windows PC (not in WinPE); published as one self-contained file. -->
+  <PropertyGroup>
+    <AssemblyName>GeckoFE.Builder</AssemblyName>
+    <AssemblyTitle>GeckoFE Builder</AssemblyTitle>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>..\..\icons\GeckoFEBuilder.ico</ApplicationIcon>
+    <ApplicationManifest>Builder.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\icons\GeckoFEBuilder.ico" LogicalName="app.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Common\GeckoFE.Common.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Windows storage WMI (MSFT_Disk), for Write to USB. -->
+    <PackageReference Include="System.Management" Version="10.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="GeckoFE.Tests" />
+    <InternalsVisibleTo Include="GeckoFE.Preview" />
+  </ItemGroup>
+</Project>

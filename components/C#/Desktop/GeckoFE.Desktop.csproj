@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>GeckoFE.Desktop</AssemblyName>
+    <AssemblyTitle>GeckoFE desktop shell</AssemblyTitle>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>..\..\icons\GeckoFEDesktop.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\icons\GeckoFEDesktop.ico" LogicalName="app.ico" />
+    <None Include="wallpaper.jpg;wallpaper-16x10.jpg" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Common\GeckoFE.Common.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Management" Version="10.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="GeckoFE.Tests" />
+    <InternalsVisibleTo Include="GeckoFE.Preview" />
+  </ItemGroup>
+</Project>

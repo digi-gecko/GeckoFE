@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\WinPEExplorer.Core\WinPEExplorer.Core.csproj" />
+  </ItemGroup>
+</Project>

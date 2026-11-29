@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Code shared by Disk Tool, Disk Imager, BitLocker Unlock, Help, the desktop shell and GeckoFE Builder. -->
+  <PropertyGroup>
+    <AssemblyName>GeckoFE.Common</AssemblyName>
+    <OutputType>Library</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyTitle>GeckoFE shared storage, IPC and display code</AssemblyTitle>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\icons\HelpCircle.ico" LogicalName="help.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="GeckoFE.Tests" />
+    <InternalsVisibleTo Include="GeckoFE.Preview" />
+  </ItemGroup>
+</Project>

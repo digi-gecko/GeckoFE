@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>WinPEExplorer.ico</ApplicationIcon>
+    <RootNamespace>WinPEExplorer.App</RootNamespace>
+    <AssemblyName>WinPEExplorer</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="WinPEExplorer.ico" LogicalName="WinPEExplorer.ico" />
+    <ProjectReference Include="..\WinPEExplorer.Core\WinPEExplorer.Core.csproj" />
+    <ProjectReference Include="..\WinPEExplorer.FileSystem\WinPEExplorer.FileSystem.csproj" />
+    <ProjectReference Include="..\WinPEExplorer.Hashing\WinPEExplorer.Hashing.csproj" />
+  </ItemGroup>
+</Project>

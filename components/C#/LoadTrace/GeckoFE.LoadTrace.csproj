@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Never part of a standard image. Built with -TraceLoads it records which .NET files the
+       programs load (a startup hook); run as a program it writes the .NET keep-list. -->
+  <PropertyGroup>
+    <AssemblyName>GeckoFE.LoadTrace</AssemblyName>
+    <AssemblyTitle>GeckoFE .NET load trace</AssemblyTitle>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+</Project>
