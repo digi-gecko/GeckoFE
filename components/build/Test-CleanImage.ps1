@@ -719,6 +719,35 @@ try {
         $env:TOOLS = $savedTools
     }
 
+    # BitQuery's TPM details: Get-Tpm when it runs, Win32_Tpm when it cannot. Run in a child process, as
+    # BitQuery runs it, against simulated commands, because the command ends with exit 1 when both fail.
+    Assert-Test ($bitQueryText -match '(?m)powershell\.exe" -NoProfile -Command "(try \{ \(Get-Tpm .+)"\r?$') 'BitQuery''s Get-Tpm command was not found.'
+    $tpmDetailsCommand = $Matches[1]
+    function Invoke-SimulatedTpmDetails {
+        param([string]$Simulation)
+        # BitQuery's failure messages go to stderr; Windows PowerShell would make them terminating errors here.
+        $ErrorActionPreference = 'Continue'
+        $script = Join-Path $temporary 'bitquery-tpm-details.ps1'
+        Set-Content -LiteralPath $script -Value ($Simulation + '; ' + $tpmDetailsCommand) -Encoding UTF8
+        $output = & (Join-Path $PSHOME 'powershell.exe') -NoProfile -NonInteractive -ExecutionPolicy Bypass -File $script 2>&1 | ForEach-Object { "$_" }
+        [pscustomobject]@{ Text = ($output -join "`n"); ExitCode = $LASTEXITCODE }
+    }
+    $noGetTpm = "function Get-Tpm { throw 'module could not be loaded' }"
+    $simulatedTpm = "function Get-CimInstance { [pscustomobject]@{ ManufacturerId = [uint32]1297303124; ManufacturerIdTxt = 'MSFT'; ManufacturerVersion = '6.4.1.400'; SpecVersion = '2.0, 0, 1.59'; IsEnabled_InitialValue = `$true; IsActivated_InitialValue = `$true; IsOwned_InitialValue = `$false } }"
+    $answers = "function Invoke-CimMethod { param(`$InputObject, `$MethodName, `$ErrorAction) `$r = [pscustomobject]@{ ReturnValue = [uint32]0 }; `$r | Add-Member -NotePropertyName `$MethodName -NotePropertyValue (`$MethodName -ne 'IsOwned'); `$r }"
+    $result = Invoke-SimulatedTpmDetails "function Get-Tpm { [pscustomobject]@{ TpmPresent = `$true; TpmReady = `$true } }; function Get-CimInstance { throw 'WMI was queried' }"
+    Assert-Test ($result.ExitCode -eq 0 -and $result.Text -match 'TpmReady\s+: True' -and $result.Text -notmatch 'WMI') 'BitQuery did not show Get-Tpm''s details when Get-Tpm runs.'
+    $result = Invoke-SimulatedTpmDetails "$noGetTpm; $simulatedTpm; $answers"
+    Assert-Test ($result.ExitCode -eq 0 -and $result.Text -match 'come from WMI' -and $result.Text -match 'module could not be loaded' -and
+        $result.Text -match 'TpmPresent\s+: True' -and $result.Text -match 'TpmReady\s+: True' -and $result.Text -match 'TpmOwned\s+: False' -and
+        $result.Text -match 'ManufacturerIdTxt\s+: MSFT' -and $result.Text -match 'SpecVersion\s+: 2\.0, 0, 1\.59') 'BitQuery did not fall back to Win32_Tpm when Get-Tpm failed.'
+    $result = Invoke-SimulatedTpmDetails "$noGetTpm; $simulatedTpm; function Invoke-CimMethod { throw 'method failed' }"
+    Assert-Test ($result.ExitCode -eq 0 -and $result.Text -match 'TpmReady\s+:\s*(\n|$)' -and $result.Text -match 'TpmEnabled\s+: True' -and $result.Text -match 'TpmOwned\s+: False') 'BitQuery''s WMI fallback did not use the initial values when the TPM queries failed.'
+    $result = Invoke-SimulatedTpmDetails "$noGetTpm; function Get-CimInstance { }"
+    Assert-Test ($result.ExitCode -eq 0 -and $result.Text -match 'TpmPresent\s+: False') 'BitQuery''s WMI fallback did not report a missing TPM.'
+    $result = Invoke-SimulatedTpmDetails "$noGetTpm; function Get-CimInstance { throw 'no WMI' }"
+    Assert-Test ($result.ExitCode -eq 1 -and $result.Text -match 'Get-Tpm failed: module could not be loaded' -and $result.Text -match 'WMI fallback failed: no WMI') 'BitQuery did not report both TPM failures.'
+
     Assert-Rejected { Invoke-CheckedReg -Arguments @('query', ('HKCU\GeckoFE_Missing_Test_' + [guid]::NewGuid().ToString('N'))) } 'Native registry failure was ignored.'
     Write-Host 'PASS: syntax, startup order, no WinXShell references, real pinned inputs, input tamper/add/remove/duplicates, application bundle and Explorer runtime layout/hashes, native TPM module staging/auto-loading/exports/signature, folder-browse COM registration, text and folder associations, FTK viewer runtime guards, publication and rollback, build argument guards, junction rejection, component ordering/idempotence/missing/failure checks including HTA, driver hash coverage, storage-driver conflict detection (including extra drivers), prebuilt bundle verification, extra driver and FTK Imager checks (a replacement must be 64-bit), GeckoFE Builder detection, cancel requests, unneeded-font, FTK translation and boot-file removal, boot menu parsing and checks (timeout, tools, extra entry, menu off, no policy, blue menu, F8 and F10 in the boot manager, global settings and boot entry, wrong name, missing store), bundle link check, unused .NET runtime file removal, image size report, load-trace hook kept out of standard images and GeckoFE Builder, FTK translations optional in GeckoFE Builder, and registry error propagation.'
     Write-Host 'No real DISM servicing or offline registry mutation was performed by these fixture tests.'

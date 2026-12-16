@@ -1066,7 +1066,7 @@
                   },
                   {
                       "Path":  "bitquery\\BitQuery.bat",
-                      "SHA256":  "0222ED378CD9834BDCB66E85DAEE17C6981A091709EAFB21DF6A8C5DDD92193B"
+                      "SHA256":  "F5AE3C68FBE0C326ED898793555BBED85ADAB6596D03D9F1286ACE331801BA45"
                   },
                   {
                       "Path":  "bitquery\\tpm-vendors.json",

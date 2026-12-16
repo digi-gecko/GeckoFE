@@ -273,7 +273,7 @@ Choose `Image partition...`and disk Imager will open with the unlocked partition
 
 ## Description
 
-This tool reports the computer's TPM details, the BitLocker status and key protectors of every read-only mounted volume. It uses Windows' own `manage-bde` and TPM commands. It only reads the information and does not make any changes.
+This tool reports the computer's TPM details, the BitLocker status and key protectors of every read-only mounted volume. It uses Windows' own `manage-bde` and TPM commands, and reads the TPM details from WMI if the TPM command cannot run. It only reads the information and does not make any changes.
 
 Use it before BitLocker Unlock to see which volumes are encrypted, whether encryption has finished, and which protectors (such as a recovery password, TPM or password) the volume has, so you know which credential you need.
 
@@ -306,7 +306,8 @@ Use it before BitLocker Unlock to see which volumes are encrypted, whether encry
 - **Cannot verify evidence disks. BitLocker queries were not run:** BitQuery could not read the disk list. Close it, press `Refresh` in Disk Tool, then open BitQuery again.
 - **A drive is skipped:** It has no physical disk behind it, such as a network or RAM drive. X: (the GeckoFE boot drive) is never queried.
 - **Could not query BitLocker status for a drive:** Read the `manage-bde` message above it. The volume may not be BitLocker, or the disk may have been disconnected.
-- **Could not query the system TPM:** The computer may have no TPM, or it is turned off in the firmware. This does not affect the BitLocker check.
+- **Get-Tpm could not run, so these details come from WMI (Win32_Tpm) instead:** Windows' TPM command does not work on some computers in GeckoFE, so BitQuery read the same TPM details from WMI. The results are still valid; the `Get-Tpm error` line below the note shows why the command failed. **TpmReady** may be blank if the TPM did not answer that question.
+- **Could not query the system TPM:** Both `Get-Tpm` and the WMI check failed; the two errors are shown above it. The computer may have no TPM, or it is turned off in the firmware. This does not affect the BitLocker check.
 - **Detected TPM Type shows Unknown type:** The vendor is not on GeckoFE's list. The vendor and version are still shown. Check the computer's documentation to confirm the type.
 
 # FTK Imager {#ftk}
