@@ -40,6 +40,8 @@ Every file in the folders above is checked byte for byte against
 [components/build/clean-inputs.json](components/build/clean-inputs.json): a missing,
 extra or changed file stops the build. To change one on purpose, replace the files, run
 `components\build\Update-CleanInputManifest.ps1` and review the change to the manifest.
+Files staged into the image also lose the Mark of the Web (the `Zone.Identifier` stream a
+download adds), so nothing on the boot media looks downloaded.
 
 Driver packages must stay exactly as their vendor made them: the signed catalog (`.cat`)
 covers the INF's bytes, so even a line-ending change breaks the signature
@@ -68,8 +70,12 @@ from Microsoft's SurfacePro9_Win11_22631_26.091.15297.0.msi.
 `C:\Windows\Microsoft.NET\assembly\GAC_64\Microsoft.Tpm.Commands\v4.0_10.0.0.0__31bf3856ad364e35`
 (SHA-256 `286F5D85F154E3FB21D670F8A35FC5ADE2087F1E34F3700C1967ECCAC83D9403`). The manifest is
 the host's `TrustedPlatformModule.psd1` with one edit, `ModuleToProcess="Microsoft.Tpm.Commands.dll"`,
-so the module loads without the GAC. `Get-Tpm` is tested in WinPE; do not run the module's
-changing commands on evidence hardware.
+so the module loads without the GAC. The DLL must reach the image without the Mark of the Web:
+.NET Framework refuses a marked assembly (`0x80131515`), and `Get-Tpm` then fails to load in WinPE.
+Unzipping a downloaded GeckoFE Builder marks every file, and up to GeckoFE 1.0.1 the mark was copied
+into the image; since 1.0.2 the build removes it from every staged file. BitQuery falls back to
+WMI (`Win32_Tpm`) if `Get-Tpm` still cannot run. Do not run the module's changing commands on
+evidence hardware.
 
 **File Explorer icon:** extracted from the build host's `explorer.exe` (icon 0, 16/32/48/256
 pixels; SHA-256 `CBE48961DCEADC9822C4B86481DD782D19065686E3C97D3067E21E8C44468882`). It must

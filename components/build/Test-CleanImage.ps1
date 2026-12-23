@@ -92,10 +92,19 @@ try {
         New-Item -ItemType Directory -Path (Split-Path $path -Parent) -Force | Out-Null
         [IO.File]::WriteAllText($path, $relative)
     }
+    # Inputs unzipped from a downloaded GeckoFE Builder carry the Mark of the Web; nothing staged may keep it.
+    function Set-DownloadMark([string]$Path) { Set-Content -LiteralPath $Path -Stream 'Zone.Identifier' -Value "[ZoneTransfer]`r`nZoneId=3" }
+    function Test-DownloadMark([string]$Path) { [bool](Get-Item -LiteralPath $Path -Stream 'Zone.Identifier' -ErrorAction SilentlyContinue) }
+    $markedInputs = @(Get-ChildItem -LiteralPath $fixture, $bundleFixture -Recurse -File)
+    foreach ($file in $markedInputs) { Set-DownloadMark $file.FullName }
+    Assert-Test (Test-DownloadMark (Join-Path $fixture 'powershell\TrustedPlatformModule\Microsoft.Tpm.Commands.dll')) 'The fixture inputs could not be marked as downloaded.'
     $mountFixture = Join-Path $temporary 'mount'
     New-Item -ItemType Directory -Path (Join-Path $mountFixture 'Windows\System32') -Force | Out-Null
     $stagedCount = Install-CleanLayout -Components $fixture -Mount $mountFixture -AppBundle $bundleFixture
     Assert-Test ($stagedCount -gt 0) 'Install-CleanLayout reported no staged files.'
+    $stillMarked = @(Get-ChildItem -LiteralPath $mountFixture -Recurse -File | Where-Object { Test-DownloadMark $_.FullName })
+    Assert-Test (-not $stillMarked.Count) "Staged files kept the download mark: $(@($stillMarked | ForEach-Object Name) -join ', ')"
+    Assert-Test (-not @($markedInputs | Where-Object { -not (Test-DownloadMark $_.FullName) }).Count) 'Staging removed the download mark from the inputs themselves.'
     Assert-Test ([IO.File]::ReadAllText((Join-Path $mountFixture 'Tools\FTKImager\FTK Imager\msvfw32.dll')) -eq 'support dll') 'The FTK Imager support DLL was not added to the bundled FTK Imager.'
     Assert-Test ([IO.File]::ReadAllText((Join-Path $mountFixture 'Tools\FTKImager\FTK Imager\fixture.dat')) -eq 'FTK Imager') 'A non-DLL file from FTK Imager support was staged over FTK Imager.'
     Assert-Test (-not (Test-Path -LiteralPath (Join-Path $mountFixture 'Tools\Shell'))) 'The removed WinXShell directory was staged.'
@@ -226,8 +235,23 @@ try {
     $trim = Remove-UnneededFonts -Mount $fontMount
     Assert-Test ($trim.Count -eq 4 -and -not (Test-Path -LiteralPath (Join-Path $fontMount 'Windows\Fonts\segoeuib.ttf')) -and (Test-Path -LiteralPath (Join-Path $fontMount 'Windows\Fonts\tahoma.ttf')) -and
         (Test-Path -LiteralPath (Join-Path $fontMount 'Windows\Fonts\OpenSans-Regular.ttf')) -and -not (Test-Path -LiteralPath (Join-Path $fontMount 'Windows\Fonts\seguiemj.ttf'))) 'Unneeded fonts were not removed exactly.'
+    # Fonts and their licence from a downloaded GeckoFE Builder are staged unmarked too.
+    $markedFonts = Join-Path $temporary 'marked-fonts'
+    Copy-Item -LiteralPath (Join-Path $components 'fonts') -Destination (Join-Path $markedFonts 'fonts') -Recurse
+    foreach ($file in Get-ChildItem -LiteralPath $markedFonts -Recurse -File) { Set-DownloadMark $file.FullName }
+    $markedFontMount = Join-Path $temporary 'marked-font-mount'
+    Install-ImageFonts -Components $markedFonts -Mount $markedFontMount | Out-Null
+    Assert-Test (-not @(Get-ChildItem -LiteralPath $markedFontMount -Recurse -File | Where-Object { Test-DownloadMark $_.FullName }).Count) 'Staged fonts or their licence kept the download mark.'
+    # The real TPM module, marked as downloaded: .NET Framework refuses the marked DLL (as in WinPE, where
+    # Get-Tpm failed), and the module check below must still load it once staged.
+    $markedModules = Join-Path $temporary 'marked-modules'
+    Copy-Item -LiteralPath (Join-Path $components 'powershell') -Destination $markedModules -Recurse
+    foreach ($file in Get-ChildItem -LiteralPath $markedModules -Recurse -File) { Set-DownloadMark $file.FullName }
+    $markedDll = (Join-Path $markedModules 'TrustedPlatformModule\Microsoft.Tpm.Commands.dll').Replace("'", "''")
+    $refused = & (Join-Path $PSHOME 'powershell.exe') -NoProfile -NonInteractive -Command ("try { [Reflection.Assembly]::LoadFrom('" + $markedDll + "') | Out-Null; 'loaded' } catch { `$_.Exception.InnerException.HResult.ToString('X') }")
+    Assert-Test ($refused -eq '80131515') "A marked TPM module was not refused by .NET Framework (got $refused); the staging check below would prove nothing."
     $nativeModules = Join-Path $temporary 'native-modules'
-    Copy-VerifiedTree -Source (Join-Path $components 'powershell') -Destination $nativeModules | Out-Null
+    Copy-VerifiedTree -Source $markedModules -Destination $nativeModules | Out-Null
     $moduleCheck = {
         param([string]$ModuleRoot)
         $ErrorActionPreference = 'Stop'

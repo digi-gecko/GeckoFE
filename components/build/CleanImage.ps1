@@ -214,6 +214,23 @@ function Assert-CleanInputs {
 Copies a tree, verifying each file's SHA-256 after copying; returns the number of files.
 Files whose path relative to Source matches an -Exclude wildcard are not copied.
 #>
+<#
+Removes the Mark of the Web (the Zone.Identifier stream Windows adds to downloaded files, and that
+unzipping a downloaded GeckoFE Builder passes to every file) from a file staged into the image.
+Copy-Item keeps the stream and the WIM stores it, so a marked file would still look downloaded in WinPE.
+.NET Framework then refuses to load a marked assembly (0x80131515), which stopped the TPM module
+loading. Nothing on GeckoFE media should be marked as downloaded.
+#>
+function Clear-DownloadMark {
+    param([Parameter(Mandatory = $true)][string]$Path)
+    if (Get-Item -LiteralPath $Path -Stream 'Zone.Identifier' -ErrorAction SilentlyContinue) {
+        Remove-Item -LiteralPath $Path -Stream 'Zone.Identifier' -Force
+        if (Get-Item -LiteralPath $Path -Stream 'Zone.Identifier' -ErrorAction SilentlyContinue) {
+            throw "The download mark could not be removed from a staged file: $Path"
+        }
+    }
+}
+
 function Copy-VerifiedTree {
     param(
         [Parameter(Mandatory = $true)][string]$Source,
@@ -231,6 +248,7 @@ function Copy-VerifiedTree {
         Assert-OrdinaryPath $target
         New-Item -ItemType Directory -Path (Split-Path $target -Parent) -Force | Out-Null
         Copy-Item -LiteralPath $file.FullName -Destination $target -Force
+        Clear-DownloadMark -Path $target
         if ((Get-FileHash -LiteralPath $file.FullName).Hash -ne (Get-FileHash -LiteralPath $target).Hash) {
             throw "Staged clean-build input differs: $target"
         }
@@ -391,6 +409,7 @@ function Install-CleanLayout {
         }
         $source = Join-Path $Components ('startup\' + $name)
         Copy-Item -LiteralPath $source -Destination $destination -Force
+        Clear-DownloadMark -Path $destination
         if ((Get-FileHash -LiteralPath $source).Hash -ne (Get-FileHash -LiteralPath $destination).Hash) {
             throw "Startup file staging verification failed: $destination"
         }
@@ -415,6 +434,7 @@ function Install-FtkSupport {
             continue
         }
         Copy-Item -LiteralPath $dll.FullName -Destination $target
+        Clear-DownloadMark -Path $target
         if ((Get-FileHash -LiteralPath $dll.FullName).Hash -ne (Get-FileHash -LiteralPath $target).Hash) {
             throw "FTK Imager support file staging verification failed: $target"
         }
@@ -440,6 +460,7 @@ function Install-ImageFonts {
         if (-not (Test-Path -LiteralPath $source -PathType Leaf)) { throw "Font missing from GeckoFE Builder: $source" }
         $target = Join-Path $imageFonts $font.File
         Copy-Item -LiteralPath $source -Destination $target -Force
+        Clear-DownloadMark -Path $target
         if ((Get-FileHash -LiteralPath $source).Hash -ne (Get-FileHash -LiteralPath $target).Hash) {
             throw "Font verification failed in the staged image: $target"
         }
@@ -449,6 +470,7 @@ function Install-ImageFonts {
     New-Item -ItemType Directory -Path $tools -Force | Out-Null
     $licence = Join-Path $tools 'OpenSans-OFL.txt'
     Copy-Item -LiteralPath (Join-Path $Components 'fonts\OFL.txt') -Destination $licence -Force
+    Clear-DownloadMark -Path $licence
     if ((Get-FileHash -LiteralPath (Join-Path $Components 'fonts\OFL.txt')).Hash -ne (Get-FileHash -LiteralPath $licence).Hash) {
         throw "Font licence verification failed in the staged image: $licence"
     }
